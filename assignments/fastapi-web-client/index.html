@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Item Lookup</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <h1>Item Lookup</h1>
+      <p>Enter an item ID to view its details.</p>
+
+      <form id="item-form">
+        <label for="item-id">Item ID</label>
+        <div class="form-controls">
+          <input id="item-id" name="item-id" type="text" required />
+          <button type="submit">Find item</button>
+        </div>
+      </form>
+
+      <p id="status" role="status" aria-live="polite"></p>
+      <section id="item-details" aria-label="Item details"></section>
+    </main>
+  </body>
+</html>

@@ -72,6 +72,30 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "fastapi-web-client",
+      "title": "Build a Web Front End",
+      "description": "Create an HTML and CSS page, then use JavaScript fetch to display an item from the FastAPI service.",
+      "path": "assignments/fastapi-web-client",
+      "dueDate": "2026-12-16",
+      "attachments": [
+        {
+          "name": "HTML Starter",
+          "file": "index.html",
+          "type": "html"
+        },
+        {
+          "name": "CSS Starter",
+          "file": "styles.css",
+          "type": "txt"
+        },
+        {
+          "name": "JavaScript Starter",
+          "file": "app.js",
+          "type": "txt"
+        }
+      ]
     }
   ]
 }
